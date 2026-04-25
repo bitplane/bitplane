@@ -3,6 +3,7 @@
    [🏠](https://bitplane.net)
    [🐱](https://github.com/bitplane)
    [🐍](https://pypi.org/user/davidsong/)
+   [🦀](https://crates.io/users/bitplane)
    |
    [🏛️](https://archive.org/details/@gareth_davidson)
    [🗺️](https://www.openstreetmap.org/user/Gareth%20Davidson)
