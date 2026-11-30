@@ -12,4 +12,4 @@
    [👽](https://www.reddit.com/user/david-song/)
 \]
 
-[![sn8ks](grassy.png)](https://sn8ks.bitplane.net)
+[![sn8ks](sn8ks.png)](https://sn8ks.bitplane.net)
