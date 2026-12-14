@@ -34,4 +34,11 @@
   <td><a href="https://bitplane.github.io/auto-paint/" title="auto-paint"><img src="icons/auto-paint.png" alt="auto-paint" title="auto-paint" width="128" height="128"></a></td>
   <td><a href="https://github.com/bitplane/nokia-dct3-re" title="nokia-dct3-re"><img src="icons/nokia-dct3-re.png" alt="nokia-dct3-re" title="nokia-dct3-re" width="128" height="128"></a></td>
  </tr>
+ <tr>
+  <td><a href="https://bitplane.net/dev/python/winhlp/" title="winhlp"><img src="icons/winhlp.png" alt="winhlp" title="winhlp" width="128" height="128"></a></td>
+  <td><a href="https://bitplane.net/dev/python/xfh/" title="xfh"><img src="icons/xfh.png" alt="xfh" title="xfh" width="128" height="128"></a></td>
+  <td><a href="https://archive.org/details/mapillary-images" title="mapillary-images"><img src="icons/mapillary-images.png" alt="mapillary-images" title="mapillary-images" width="128" height="128"></a></td>
+  <td><a href="https://bitplane.net/dev/python/crunchmania/" title="crunchmania"><img src="icons/crunchmania.png" alt="crunchmania" title="crunchmania" width="128" height="128"></a></td>
+  <td><a href="https://www.npmjs.com/package/narrator-ts" title="narrator-ts"><img src="icons/narrator-ts.png" alt="narrator-ts" title="narrator-ts" width="128" height="128"></a></td>
+ </tr>
 </table>
