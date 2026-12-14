@@ -27,4 +27,11 @@
   <td><a href="https://bitplane.net/dev/python/pillow-wmf" title="pillow-wmf"><img src="icons/pillow-wmf.png" alt="pillow-wmf" title="pillow-wmf" width="128" height="128"></a></td>
   <td><a href="https://bitplane.net/log/2026/04/netpbm/" title="pillow-netpbm"><img src="icons/pillow-netpbm.png" alt="pillow-netpbm" title="pillow-netpbm" width="128" height="128"></a></td>
  </tr>
+ <tr>
+  <td><a href="https://play.google.com/store/apps/details?id=net.bitplane.android.microphone" title="microphone"><img src="icons/microphone.png" alt="microphone" title="microphone" width="128" height="128"></a></td>
+  <td><a href="https://play.google.com/store/apps/details?id=net.bitplane.android.rainwatch" title="rainwatch"><img src="icons/rainwatch.png" alt="rainwatch" title="rainwatch" width="128" height="128"></a></td>
+  <td><a href="https://play.google.com/store/apps/details?id=net.bitplane.android.resample" title="resample"><img src="icons/resample.png" alt="resample" title="resample" width="128" height="128"></a></td>
+  <td><a href="https://bitplane.github.io/auto-paint/" title="auto-paint"><img src="icons/auto-paint.png" alt="auto-paint" title="auto-paint" width="128" height="128"></a></td>
+  <td><a href="https://github.com/bitplane/nokia-dct3-re" title="nokia-dct3-re"><img src="icons/nokia-dct3-re.png" alt="nokia-dct3-re" title="nokia-dct3-re" width="128" height="128"></a></td>
+ </tr>
 </table>
