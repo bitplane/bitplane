@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>blkcache — cached blocks over two storage layers</title>
+  <defs>
+    <g id="drive" stroke="#10263c" stroke-width="5" stroke-linejoin="round">
+      <path fill="#506d8c" d="M12 56 128 0l116 56v30l-116 56L12 86Z"/>
+      <path fill="#263e5b" d="M128 112l116-56v30l-116 56Z"/>
+      <path fill="#a7bed4" d="M12 56 128 0l116 56-116 56Z"/>
+      <path stroke-linecap="round" d="M28 79l57 27"/>
+      <path stroke="#6bffbd" stroke-width="9" stroke-linecap="round" d="M108 117h.1"/>
+      <path stroke-linecap="round" d="M194 99V88m14 4V81m14 4V74"/>
+    </g>
+    <g id="block" stroke="#10263c" stroke-width="4" stroke-linejoin="round">
+      <path fill="#119ca7" d="m0 0 36 18v22L0 22Z"/>
+      <path fill="#117083" d="m36 18 36-18v22L36 40Z"/>
+      <path fill="#68ece0" d="m0 0 36-18L72 0 36 18Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#drive" y="104"/>
+  <use xlink:href="#drive" y="59"/>
+  <use xlink:href="#block" x="92" y="33"/>
+  <use xlink:href="#block" x="53" y="52"/>
+  <use xlink:href="#block" x="131" y="52"/>
+  <use xlink:href="#block" x="14" y="71"/>
+  <use xlink:href="#block" x="170" y="71"/>
+  <use xlink:href="#block" x="53" y="90"/>
+  <use xlink:href="#block" x="131" y="90"/>
+  <use xlink:href="#block" x="92" y="109"/>
+  <g stroke="#10263c" stroke-width="4" stroke-linejoin="round">
+    <path fill="#ffac3d" d="m92 48 36 18v22L92 70Z"/>
+    <path fill="#e0762a" d="m128 66 36-18v22l-36 18Z"/>
+    <path fill="#ffdf74" d="m92 48 36-18 36 18-36 18Z"/>
+  </g>
+</svg>

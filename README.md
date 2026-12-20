@@ -18,7 +18,7 @@
   <td><a href="https://bitplane.net/dev/python/bittty" title="bittty"><img src="icons/bittty.png" alt="bittty" title="bittty" width="128" height="128"></a></td>
   <td><a href="https://github.com/bitplane/mountin" title="mountin"><img src="icons/mountin.png" alt="mountin" title="mountin" width="128" height="128"></a></td>
   <td><a href="https://github.com/bitplane/nokia-dct3-re" title="nokia-dct3-re"><img src="icons/nokia-dct3-re.png" alt="nokia-dct3-re" title="nokia-dct3-re" width="128" height="128"></a></td>
-  <td><a href="https://bitplane.net/dev/python/blkcache/" title="blkcache"><img src="icons/blkcache.png" alt="blkcache" title="blkcache" width="128" height="128"></a></td>
+  <td><a href="https://bitplane.net/dev/python/blkcache/" title="blkcache"><img src="icons/blkcache.svg" alt="blkcache" title="blkcache" width="128" height="128"></a></td>
  </tr>
  <tr>
   <td><a href="https://bitplane.net/dev/rust/rars" title="rars"><img src="icons/rars.png" alt="rars" title="rars" width="128" height="128"></a></td>
@@ -72,8 +72,8 @@
  <tr>
   <td><a href="https://github.com/bitplane/schrodingers-rng" title="schrodingers-rng"><img src="icons/schrodingers-rng.png" alt="schrodingers-rng" title="schrodingers-rng" width="128" height="128"></a></td>
   <td><a href="https://bitplane.net/log/2012/02/airlock-mic-project/" title="bubbler"><img src="icons/bubbler.png" alt="bubbler" title="bubbler" width="128" height="128"></a></td>
-  <td><a href="https://irrlicht.sf.net/" title="irrlicht"><img src="icons/irrlicht.png" alt="irrlicht" title="irrlicht" width="128" height="128"></a></td>
-  <td><a href="https://mediaarea.net/en/MediaInfo" title="MediaInfo"><img src="icons/mediainfo.png" alt="MediaInfo" title="MediaInfo" width="128" height="128"></a></td>
-  <td><a href="https://imagemagick.org/" title="ImageMagick"><img src="icons/imagemagick.png" alt="ImageMagick" title="ImageMagick" width="128" height="128"></a></td>
+  <td><a href="https://bitplane.net/log/2009/03/milk-scanner/" title="milk-scanner"><img src="icons/milk-scanner.png" alt="milk-scanner" title="milk-scanner" width="128" height="128"></a></td>
+  <td><a href="https://github.com/bitplane/sn8kfonts" title="sn8kfonts"><img src="icons/sn8kfonts.png" alt="sn8kfonts" title="sn8kfonts" width="128" height="128"></a></td>
+  <td><a href="https://bitplane.net/log/2026/04/mkfs/" title="mkfs"><img src="icons/mkfs.png" alt="mkfs" title="mkfs" width="128" height="128"></a></td>
  </tr>
 </table>
