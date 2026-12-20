@@ -15,10 +15,10 @@
 <table>
  <tr>
   <td><a href="https://sn8ks.bitplane.net" title="sn8ks"><img src="icons/sn8ks.png" alt="sn8ks" title="sn8ks" width="128" height="128"></a></td>
+  <td><a href="https://bitplane.net/dev/rust/rars" title="rars"><img src="icons/rars.png" alt="rars" title="rars" width="128" height="128"></a></td>
   <td><a href="https://github.com/bitplane/paintrs" title="paintrs"><img src="icons/paintrs.png" alt="paintrs" title="paintrs" width="128" height="128"></a></td>
   <td><a href="https://bitplane.github.io/auto-paint/" title="auto-paint"><img src="icons/auto-paint.png" alt="auto-paint" title="auto-paint" width="128" height="128"></a></td>
-  <td><a href="https://amos.bitplane.net" title="amos-ts"><img src="icons/amos-ts.png" alt="amos-ts" title="amos-ts" width="128" height="128"></a></td>
-  <td><a href="https://github.com/bitplane/amos-abk" title="amos-abk"><img src="icons/amos-abk.png" alt="amos-abk" title="amos-abk" width="128" height="128"></a></td>
+  <td><a href="https://bitplane.net/dev/python/bittty" title="bittty"><img src="icons/bittty.png" alt="bittty" title="bittty" width="128" height="128"></a></td>
  </tr>
  <tr>
   <td><a href="https://bitplane.net/dev/python/pillow-zx-spectrum" title="pillow-zx-spectrum"><img src="icons/pillow-zx-spectrum.png" alt="pillow-zx-spectrum" title="pillow-zx-spectrum" width="128" height="128"></a></td>
@@ -35,11 +35,11 @@
   <td><a href="https://archive.org/details/mapillary-images" title="mapillary-images"><img src="icons/mapillary-images.png" alt="mapillary-images" title="mapillary-images" width="128" height="128"></a></td>
  </tr>
  <tr>
-  <td><a href="https://bitplane.net/dev/rust/rars" title="rars"><img src="icons/rars.png" alt="rars" title="rars" width="128" height="128"></a></td>
+  <td><a href="https://github.com/bitplane/mountin" title="mountin"><img src="icons/mountin.png" alt="mountin" title="mountin" width="128" height="128"></a></td>
   <td><a href="https://bitplane.net/dev/python/xfh/" title="xfh"><img src="icons/xfh.png" alt="xfh" title="xfh" width="128" height="128"></a></td>
   <td><a href="https://bitplane.net/dev/python/crunchmania/" title="crunchmania"><img src="icons/crunchmania.png" alt="crunchmania" title="crunchmania" width="128" height="128"></a></td>
+  <td><a href="https://github.com/bitplane/amiga-lzx" title="amiga-lzx"><img src="icons/amiga-lzx.png" alt="amiga-lzx" title="amiga-lzx" width="128" height="128"></a></td>
   <td><a href="https://bitplane.net/dev/python/winhlp/" title="winhlp"><img src="icons/winhlp.png" alt="winhlp" title="winhlp" width="128" height="128"></a></td>
-  <td><a href="https://www.npmjs.com/package/narrator-ts" title="narrator-ts"><img src="icons/narrator-ts.png" alt="narrator-ts" title="narrator-ts" width="128" height="128"></a></td>
  </tr>
  <tr>
   <td><a href="https://github.com/bitplane/ganban" title="ganban"><img src="icons/ganban.png" alt="ganban" title="ganban" width="128" height="128"></a></td>
@@ -49,7 +49,10 @@
   <td><a href="https://github.com/bitplane/chuda" title="chuda"><img src="icons/chuda.png" alt="chuda" title="chuda" width="128" height="128"></a></td>
  </tr>
  <tr>
-  <td><a href="https://bitplane.net/dev/python/bittty" title="bittty"><img src="icons/bittty.png" alt="bittty" title="bittty" width="128" height="128"></a></td>
+  <td><a href="https://amos.bitplane.net" title="amos-ts"><img src="icons/amos-ts.png" alt="amos-ts" title="amos-ts" width="128" height="128"></a></td>
+  <td><a href="https://github.com/bitplane/amos-abk" title="amos-abk"><img src="icons/amos-abk.png" alt="amos-abk" title="amos-abk" width="128" height="128"></a></td>
+  <td><a href="https://github.com/bitplane/datatypes" title="datatypes"><img src="icons/datatypes.png" alt="datatypes" title="datatypes" width="128" height="128"></a></td>
+  <td><a href="https://www.npmjs.com/package/narrator-ts" title="narrator-ts"><img src="icons/narrator-ts.png" alt="narrator-ts" title="narrator-ts" width="128" height="128"></a></td>
   <td><a href="https://github.com/bitplane/ttx42" title="ttx42"><img src="icons/ttx42.png" alt="ttx42" title="ttx42" width="128" height="128"></a></td>
  </tr>
 </table>
