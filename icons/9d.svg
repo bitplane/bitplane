@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
-  <title>9d — British penny, 1967</title>
+  <title>9d — Nine D, 2025</title>
   <defs>
     <linearGradient id="rim" x2=".55" y2="1">
       <stop stop-color="#ffdb9a"/><stop offset=".48" stop-color="#ae633b"/><stop offset=".8" stop-color="#71381e"/><stop offset="1" stop-color="#d08a54"/>
@@ -17,15 +17,12 @@
   <circle cx="128" cy="128" r="117" fill="url(#field)" stroke="#783f25" stroke-width="2"/>
   <circle cx="128" cy="128" r="119" fill="none" stroke="#efae70" stroke-width="6" stroke-dash="2.6 4.32"/>
   <g font-family="DejaVu Serif,serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#ffca8c" stroke="#572918" stroke-width="1" paint-order="stroke">
-    <text transform="translate(42 91) rotate(-68)">O</text>
-    <text transform="translate(54 72) rotate(-52)">N</text>
-    <text transform="translate(71 55) rotate(-37)">E</text>
-    <text transform="translate(116 36) rotate(-7)">P</text>
-    <text transform="translate(138 36) rotate(6)">E</text>
-    <text transform="translate(161 42) rotate(21)">N</text>
-    <text transform="translate(182 54) rotate(36)">N</text>
-    <text transform="translate(196 66) rotate(51)">Y</text>
-    <text x="128" y="228" font-size="27" letter-spacing="3">1967</text>
+    <text transform="translate(68 58) rotate(-41)">N</text>
+    <text transform="translate(87 46) rotate(-26)">I</text>
+    <text transform="translate(108 38) rotate(-13)">N</text>
+    <text transform="translate(134 36) rotate(4)">E</text>
+    <text transform="translate(178 51) rotate(33)">D</text>
+    <text x="128" y="228" font-size="27" letter-spacing="3">2025</text>
   </g>
   <g stroke-linejoin="round" stroke-linecap="round">
     <!-- Lighthouse and sea -->

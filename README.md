@@ -72,5 +72,8 @@
  <tr>
   <td><a href="https://github.com/bitplane/schrodingers-rng" title="schrodingers-rng"><img src="icons/schrodingers-rng.png" alt="schrodingers-rng" title="schrodingers-rng" width="128" height="128"></a></td>
   <td><a href="https://bitplane.net/log/2012/02/airlock-mic-project/" title="bubbler"><img src="icons/bubbler.png" alt="bubbler" title="bubbler" width="128" height="128"></a></td>
+  <td><a href="https://bitplane.net/dev/python/blkcache/" title="blkcache"><img src="icons/blkcache.png" alt="blkcache" title="blkcache" width="128" height="128"></a></td>
+  <td><a href="https://mediaarea.net/en/MediaInfo" title="MediaInfo"><img src="icons/mediainfo.png" alt="MediaInfo" title="MediaInfo" width="128" height="128"></a></td>
+  <td><a href="https://imagemagick.org/" title="ImageMagick"><img src="icons/imagemagick.png" alt="ImageMagick" title="ImageMagick" width="128" height="128"></a></td>
  </tr>
 </table>
