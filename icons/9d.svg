@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <title>9d — British penny, 1967</title>
+  <defs>
+    <linearGradient id="rim" x2=".55" y2="1">
+      <stop stop-color="#ffdb9a"/><stop offset=".48" stop-color="#ae633b"/><stop offset=".8" stop-color="#71381e"/><stop offset="1" stop-color="#d08a54"/>
+    </linearGradient>
+    <radialGradient id="field" cx=".36" cy=".25" r=".78">
+      <stop stop-color="#bc774c"/><stop offset=".6" stop-color="#8d4c2b"/><stop offset="1" stop-color="#562c1b"/>
+    </radialGradient>
+    <linearGradient id="relief" x2=".85" y2=".6">
+      <stop stop-color="#ffe1a3"/><stop offset=".42" stop-color="#ecac72"/><stop offset="1" stop-color="#b4683d"/>
+    </linearGradient>
+    <circle id="shield" cx="85" cy="153" r="34"/>
+    <clipPath id="flag"><use xlink:href="#shield"/></clipPath>
+  </defs>
+  <circle cx="128" cy="128" r="125" fill="url(#rim)" stroke="#552b1c" stroke-width="3"/>
+  <circle cx="128" cy="128" r="117" fill="url(#field)" stroke="#783f25" stroke-width="2"/>
+  <circle cx="128" cy="128" r="119" fill="none" stroke="#efae70" stroke-width="6" stroke-dash="2.6 4.32"/>
+  <g font-family="DejaVu Serif,serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#ffca8c" stroke="#572918" stroke-width="1" paint-order="stroke">
+    <text transform="translate(42 91) rotate(-68)">O</text>
+    <text transform="translate(54 72) rotate(-52)">N</text>
+    <text transform="translate(71 55) rotate(-37)">E</text>
+    <text transform="translate(116 36) rotate(-7)">P</text>
+    <text transform="translate(138 36) rotate(6)">E</text>
+    <text transform="translate(161 42) rotate(21)">N</text>
+    <text transform="translate(182 54) rotate(36)">N</text>
+    <text transform="translate(196 66) rotate(51)">Y</text>
+    <text x="128" y="228" font-size="27" letter-spacing="3">1967</text>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Lighthouse and sea -->
+    <path fill="#db9458" stroke="#512817" stroke-width="2" d="M28 142l5-25h6l4 25zm2-25v-4h12v4zm3-4v-7l3-4 3 4v7z"/>
+    <path fill="none" stroke="#bc7747" stroke-width="2" d="M24 144h202M26 150l19-1m147 0 35 2m-43 5 38-1m-26 7h24m-22 6h18m-150 32h124"/>
+    <!-- Britannia, helmet and robes -->
+    <g fill="url(#relief)" stroke="#522917" stroke-width="2.5">
+      <path d="M108 146q-13-17-3-44l10-19-8-13 12-17 19 4 2 10 5 9-5 1-1 8-12 1 1 7 11 13 1 26 27 7 6 12-3 30 12 10 12 1 1 5H94z"/>
+      <path d="M110 77q-9-12-1-21 9-10 22-3 6 3 8 12l8 4-25 1-7 13-9 2z"/>
+      <path d="M125 51q-24-22-36 6l-5 23 12-7 5-19 12-3 5 4z"/>
+      <path d="M136 105l14 10 21-15 7 4-23 22-9 2-12-6"/>
+      <path d="M116 96q-9-6-17 5l-16 10-13-1-5 8 21 3 22-10"/>
+      <path d="M110 126q7 10 33 7l22 4q-18 7-22 31l-3 19 14 9H88l6-42z"/>
+    </g>
+    <path fill="none" stroke="#84431f" stroke-width="3" d="M111 65l18-5m5 11h2m-9 21-15 23m19-13-12 20m13-9-6 13m-15 11 30 4m-33 4 25 4-16 33m24-31-12 33m26-35-6 31m11-29 2 26"/>
+    <!-- Trident -->
+    <path stroke="#562818" stroke-width="7" d="M164 133l20-33"/>
+    <path stroke="#f5b776" stroke-width="3.5" fill="none" d="M164 133l29-48m-18-6-4 13 13 8 15 4 7-12"/>
+    <path fill="#ffca84" d="M178 86l2-17-12 13zm9 1 11-11-3 16zm11 8 12-13-3 18z"/>
+    <path fill="#ebb070" stroke="#65331d" stroke-width="2" d="M171 98l9-4 9 5-5 10-12-5z"/>
+    <!-- Union shield -->
+    <use xlink:href="#shield" fill="#92502e" stroke="#4e2515" stroke-width="10"/>
+    <g clip-path="url(#flag)" fill="none">
+      <path stroke="#e3a065" stroke-width="9" d="M49 128l72 50m0-50-72 50"/>
+      <path stroke="#733718" stroke-width="3" d="M49 128l72 50m0-50-72 50"/>
+      <path stroke="#612d19" stroke-width="18" d="M46 153h78m-39-39v78"/>
+      <path stroke="#ffca88" stroke-width="11" d="M46 153h78m-39-39v78"/>
+    </g>
+    <use xlink:href="#shield" fill="none" stroke="url(#rim)" stroke-width="5"/>
+  </g>
+</svg>
