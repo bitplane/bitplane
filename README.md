@@ -16,7 +16,7 @@
  <tr>
   <td><a href="https://sn8ks.bitplane.net" title="sn8ks"><img src="icons/sn8ks.png" alt="sn8ks" title="sn8ks" width="128" height="128"></a></td>
   <td><a href="https://bitplane.net/dev/python/bittty" title="bittty"><img src="icons/bittty.png" alt="bittty" title="bittty" width="128" height="128"></a></td>
-  <td><a href="https://github.com/bitplane/mountin" title="mountin"><img src="icons/mountin.png" alt="mountin" title="mountin" width="128" height="128"></a></td>
+  <td><a href="https://github.com/bitplane/mountin" title="mountin"><img src="icons/mountin.svg" alt="mountin" title="mountin" width="128" height="128"></a></td>
   <td><a href="https://github.com/bitplane/nokia-dct3-re" title="nokia-dct3-re"><img src="icons/nokia-dct3-re.png" alt="nokia-dct3-re" title="nokia-dct3-re" width="128" height="128"></a></td>
   <td><a href="https://bitplane.net/dev/python/blkcache/" title="blkcache"><img src="icons/blkcache.svg" alt="blkcache" title="blkcache" width="128" height="128"></a></td>
  </tr>
